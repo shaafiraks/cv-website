@@ -4,7 +4,7 @@ export const DATA = {
   phone: "+62 811 1106 087",
   summary: "Front-end developer with a background in Physics and over 3 years of experience building web applications with Angular and TypeScript. I’ve delivered customer-service portals and internal procurement tools used by thousands of people. I integrate REST APIs, resolve production bugs, and write clean, maintainable code.",
   projects: [
-    { name: "Banting Raket App", tag: "Web application", color: "mint", text: "Open play manager for a badminton community, from player check-in and automatic match making to live scores and shareable results. Built on a Go API and PostgreSQL, and deployed on Render.", url: "https://banting-raket-app.onrender.com/" },
+    { name: "Banting Raket App", tag: "Web application", color: "mint", text: "Open play manager for a badminton community, from player check-in and automatic match making to live scores and shareable results. Built on a Go API and PostgreSQL, and deployed on Render.", url: "https://banting-raket-app.onrender.com/#/try/c07738f7d4c684fd" },
     // { name: "Banking Inventory Management System", tag: "Vue.js · Bootstrap", color: "butter", text: "Internal procurement and inventory tracking, from purchase requests to item receiving, connected to Java Spring Boot APIs." },
     // { name: "Banking Application", tag: "Angular · TypeScript", color: "coral", text: "Customer-service web applications for a leading Indonesian bank, used by thousands of internal users." }
   ],
